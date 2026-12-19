@@ -183,16 +183,6 @@ frhd-track {
   background: #d0dfe3;
 }
 
-.frhd-track-logo {
-  position: absolute;
-  top: 10px;
-  left: 14px;
-  width: 100px;
-  height: auto;
-  pointer-events: none;
-  filter: drop-shadow(0 1px 3px rgba(0,0,0,0.4));
-}
-
 .frhd-track-play {
   position: absolute;
   bottom: 0;
@@ -232,8 +222,6 @@ frhd-track {
 
   .tl-date-text { font-size: 10px; }
   .tl-text { font-size: 13px; }
-
-  .frhd-track-logo { width: 72px; top: 7px; left: 10px; }
 
   .tl-entry.notable .tl-text { padding: 8px 10px; }
 }
