@@ -53,6 +53,14 @@ Defined in `components/frhd-topbar.js`. Renders the sticky top bar with a breadc
 
 Defined in `timeline/components/frhd-track.js`. Used only on timeline year pages. Renders a clickable track thumbnail embed that links to the track on freeriderhd.com.
 
+**Important**
+
+For each thumbnail you add, due to security issues, you need to manually download the image from:
+
+https://www.freeriderhd.com/t/{ID}/pic/768x250 (make sure to swap `{ID}` with the track ID)
+
+Name the file `{ID}.jpg` and place it under `timeline/assets/thumbnails`.
+
 **Attributes**
 
 | Attribute | Required | Description |
