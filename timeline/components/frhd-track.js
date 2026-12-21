@@ -22,7 +22,7 @@ class FrhdTrack extends HTMLElement {
     }
 
     const trackUrl = `https://www.freeriderhd.com/t/${trackId}`;
-    const localImg = `/timeline/assets/thumbnails/${trackId}.jpg`;
+    const localImg = `../assets/thumbnails/${trackId}.jpg`;
     const liveImg  = `https://www.freeriderhd.com/t/${trackId}/pic/768x250`;
 
     this.innerHTML = `
